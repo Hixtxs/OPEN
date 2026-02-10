@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>For Your Eyes Only 💖</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.cdnfonts.com/css/creato-display" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- PAGE 1 PASSWORD -->
+<div class="page active" id="page1">
+  <div class="container">
+
+    <div class="left">
+      <img src="assets/1st-left.jpg">
+      <h2>For your eyes only 💕</h2>
+    </div>
+
+    <div class="right">
+      <h3>Enter Passcode</h3>
+
+      <div class="dots">
+        <span></span><span></span><span></span>
+        <span></span><span></span><span></span>
+      </div>
+
+      <div class="keypad">
+        <button onclick="pressKey('1')">1</button>
+        <button onclick="pressKey('2')">2</button>
+        <button onclick="pressKey('3')">3</button>
+
+        <button onclick="pressKey('4')">4</button>
+        <button onclick="pressKey('5')">5</button>
+        <button onclick="pressKey('6')">6</button>
+
+        <button onclick="pressKey('7')">7</button>
+        <button onclick="pressKey('8')">8</button>
+        <button onclick="pressKey('9')">9</button>
+
+        <button class="empty"></button>
+        <button onclick="pressKey('0')">0</button>
+        <button onclick="deleteKey()">⌫</button>
+      </div>
+
+      <div id="error" class="hidden">
+        <p>Are you sure you are my girlfriend? 😤</p>
+        <img src="assets/wrong.gif">
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- PAGE 2 OPTIONS -->
+<div class="page" id="page2">
+  <h2>Choose any option to begin 💖</h2>
+
+  <div class="options">
+    <img src="assets/letter-pic.jpg" onclick="openOption(1)">
+    <img src="assets/couple1.jpg" onclick="openOption(2)">
+    <img src="assets/spotify-cover.jpg" onclick="openOption(3)">
+    <img src="assets/flowers.gif" onclick="openOption(4)">
+  </div>
+
+  <div class="footer-container">
+    <p class="effort-msg">I hope you appreciate my effort ✨</p>
+    <button class="exit-btn" onclick="exitSite()">EXIT</button>
+  </div>
+</div>
+
+<!-- OPTION 1 -->
+<div class="page" id="option1">
+  <button class="back" onclick="goBack()">← Back</button>
+
+  <div class="split">
+    <div class="paper">
+      <h2>I am sorry. 💌</h2>
+      <p>
+        I’m writing this because I wanted to say how truly sorry I am for everything that’s happened lately. 
+        It weighs on me so much knowing that I haven't been treating you the way you deserve, and I feel a lot 
+        of guilt seeing how much you've been struggling because of my actions.
+        <br><br>
+        I am especially sorry for being avoidant. I know it’s hard to feel close to someone when they pull away. 
+        I also want to apologize for lashing out; I know a lot of the stress is coming from things outside our 
+        relationship, but that’s no excuse to take it out on you. Kapoy naman gud kaayo atong gaka awayan and I 
+        hate that we're going through this.
+        <br><br>
+        I love you so much, and I truly hope ma okay nata. I really want to make sure this doesn't happen again. 
+        I’m going to try harder for us. Thank you for being so understanding. 💙
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- OPTION 2 GALLERY -->
+<div class="page" id="option2">
+<button class="back" onclick="goBack()">← Back</button>
+
+<div class="gallery">
+<img src="assets/pic1.jpg">
+<img src="assets/pic2.jpg">
+<img src="assets/pic3.jpg">
+<img src="assets/pic4.jpg">
+<img src="assets/pic5.jpg">
+<img src="assets/pic6.jpg">
+<img src="assets/pic7.jpg">
+<img src="assets/pic8.jpg">
+<img src="assets/pic9.jpg">
+</div>
+</div>
+
+<!-- OPTION 3 MUSIC -->
+<div class="page" id="option3">
+  <button class="back" onclick="goBack()">← Back</button>
+
+  <div class="youtube-container">
+    <!-- LEFT: Main Video Player -->
+    <div class="main-player">
+      <div class="video-placeholder">
+        <img src="assets/spotify-cover1.jpg" id="main-song-pic" alt="Song Cover">
+      </div>
+      <div class="video-meta">
+        <h3>A song dedicated to you. 🎶</h3>
+        <div class="channel-bar">
+          <div class="channel-info">
+            <img src="assets/profile-pic.jpg" class="pfp">
+            <div>
+              <p class="channel-name">Your Lover</p>
+              <p class="subs">1M subscribers</p>
+            </div>
+            <button class="sub-btn">Subscribe</button>
+          </div>
+          <audio controls autoplay loop>
+            <source src="assets/iloveyou.mp3" type="audio/mpeg">
+          </audio>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Sidebar -->
+    <div class="sidebar">
+      <p class="sidebar-title">Next up</p>
+
+      <div class="side-item">
+        <img src="assets/pic1.jpg">
+        <div class="side-text">
+          <p class="img-title">I love making you happy.</p>
+          <p class="img-stats">1.2M views • 1 year ago</p>
+        </div>
+      </div>
+
+      <div class="side-item">
+        <img src="assets/pic2.jpg">
+        <div class="side-text">
+          <p class="img-title">My favorite person</p>
+          <p class="img-stats">500k views • 2 months ago</p>
+        </div>
+      </div>
+
+      <div class="side-item">
+        <img src="assets/couple1.jpg">
+        <div class="side-text">
+          <p class="img-title">Together. Forever.</p>
+          <p class="img-stats">99M views • 2hrs ago</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- OPTION 4 FLOWERS -->
+<div class="page" id="option4">
+  <button class="back" onclick="goBack()">← Back</button>
+
+  <div class="flowers">
+    <img src="assets/flowers.jpg">
+    <h2>FLOWERS FOR YOU 🌸</h2>
+    <h3>I LOVE YOU SO MUCH.</h3>
+    <h4>05/18/2024</h4>
+  </div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
